@@ -55,3 +55,253 @@ a {
   color: var(--color-text-muted);
   font-size: 0.9rem;
 }
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  padding: 20px 30px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.header-title {
+  background: #ffffff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  font-weight: bold;
+  color: #212529;
+  font-size: 18px;
+  margin: 0;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+  background-color: transparent;
+  width: 100%;
+}
+
+.auth-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form h1 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+  color: #212529;
+}
+
+.login-form label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: -5px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.login-form input:focus {
+  border-color: #3b82f6;
+}
+
+.login-form button {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-form button:hover {
+  background-color: #2563eb;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal !important;
+  font-size: 14px;
+  color: #4a5568;
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.error-tooltip {
+  position: absolute;
+  top: 60%;
+  left: -15px;
+  transform: translate(-100%, -50%);
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #333;
+  white-space: nowrap;
+  display: none;
+  align-items: center;
+  z-index: 10;
+}
+
+.error-tooltip::before {
+  content: "!";
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+  background: #ff5a00;
+  color: white;
+  border-radius: 3px;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.error-tooltip::after {
+  content: "";
+  position: absolute;
+  right: -6px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 6px 0 6px 6px;
+  border-style: solid;
+  border-color: transparent transparent transparent #e0e0e0;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  max-width: 750px;
+  min-height: 350px;
+}
+
+.profile-card__avatar {
+  width: 140px;
+  height: 140px;
+  background-color: #e2e8f0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #718096;
+  flex-shrink: 0;
+  margin: 0 auto;
+}
+
+.profile-card__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1;
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-field__label {
+  font-size: 12px;
+  color: #a0aec0;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.profile-field__value {
+  font-size: 18px;
+  color: #2d3748;
+  font-weight: 500;
+}
+
+@media (min-width: 600px) {
+  .profile-card {
+    flex-direction: row;
+    align-items: center;
+    padding: 40px;
+  }
+  
+  .profile-card__avatar {
+    margin: 0;
+  }
+}
+
+@media (min-width: 1200px) {
+  .profile-card {
+    max-width: 850px;
+    padding: 50px;
+    gap: 50px;
+  }
+
+  .profile-card__avatar {
+    width: 180px;
+    height: 180px;
+    font-size: 24px;
+  }
+}
