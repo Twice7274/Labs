@@ -1,6 +1,6 @@
 {
   "users": [
-    { "id": 1, "login": "demo", "password": "demo123", "name": "Демо Пользователь" }
+    { "id": 1, "login": "demo", "password": "demo123", "name": "demo Пользователь" }
   ],
   "tasks": [
     { "id": 1, "title": "Подготовить отчёт по лабораторной", "description": "Собрать скриншоты и описать выводы", "status": "in-progress", "priority": "high", "dueDate": "2026-11-10", "userId": 1 },
