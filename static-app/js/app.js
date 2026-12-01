@@ -47,3 +47,55 @@ console.log("За 3 семестр:", getGradesBySemester(grades, 3));
 console.log("Средний балл (все):", getAverageGrade(grades));
 console.log("Средний балл (3 семестр):", getAverageGradeBySemester(grades, 3));
 console.log("Лучший предмет:", getBestSubject(grades));
+
+const form = document.querySelector(".login-form");
+const message = document.querySelector("#login-message");
+
+if (form) {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const loginInput = document.querySelector("#login");
+    const passwordInput = document.querySelector("#pwd");
+    const login = loginInput.value;
+    const password = passwordInput.value;
+
+    if (login === "") {
+      loginInput.classList.add("input--error");
+    } else {
+      loginInput.classList.remove("input--error");
+    }
+
+    if (password === "") {
+      passwordInput.classList.add("input--error");
+    } else {
+      passwordInput.classList.remove("input--error");
+    }
+
+    message.textContent = validateLogin(login, password);
+    const isSuccess = login === "demo" && password === "demo123";
+    message.classList.toggle("message--success", isSuccess);
+    message.classList.toggle("message--error", !isSuccess);
+  });
+}
+
+const tabButtons = document.querySelectorAll(".tab-button");
+const tabPanels = document.querySelectorAll(".tab-panel");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => b.classList.remove("is-active"));
+    tabPanels.forEach((p) => p.classList.add("is-hidden"));
+    btn.classList.add("is-active");
+    document.querySelector(btn.dataset.target).classList.remove("is-hidden");
+  });
+});
+
+const list = document.querySelector("#grades-list");
+
+if (list) {
+  grades.forEach((g) => {
+    const item = document.createElement("li");
+    item.textContent = `${g.subject} — ${g.grade}`;
+    list.appendChild(item);
+  });
+}

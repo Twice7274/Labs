@@ -9,38 +9,38 @@
 <body>
   <header class="app-header">
     <div class="app-header__logo">Учебный проект</div>
-    <div style="background-color: #9d2121;">
     <nav class="app-nav"></nav>
   </header>
 
   <main class="app-main">
-  <section class="auth-card">
-    <form class="login-form" action="#" method="post">
-      <h1>Вход</h1>
+    <section class="auth-card">
+      <form class="login-form" action="#" method="post" novalidate>
+        <h1>Вход</h1>
 
-      <label for="login">Логин</label>
-      <input id="login" type="text" required>
+        <label for="login">Логин</label>
+        <input id="login" type="text" required>
 
-      <div class="input-wrapper">
-        <label for="pwd">Пароль</label>
-        <input id="pwd" type="password" required>
-        <div class="error-tooltip">Заполните это поле.</div>
-      </div>
+        <div class="input-wrapper">
+          <label for="pwd">Пароль</label>
+          <input id="pwd" type="password" required>
+          <div class="error-tooltip">Заполните это поле.</div>
+        </div>
 
-      <label class="checkbox-label">
-        <input type="checkbox" id="remember">
-        Запомнить меня
-      </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="remember">
+          Запомнить меня
+        </label>
 
-      <button type="submit">Войти</button>
-    </form>
-  </section>
+        <button type="submit">Войти</button>
+      </form>
+      <p id="login-message"></p>
+    </section>
   </main>
 
   <footer class="app-footer">
     <p>&copy; 2026 «Учебный проект»</p>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js" defer></script>
 </body>
 </html>

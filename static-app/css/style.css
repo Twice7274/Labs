@@ -305,3 +305,13 @@ footer {
     font-size: 24px;
   }
 }
+
+.message--success {
+  color: #00A896;
+  font-weight: bold;
+}
+
+.message--error {
+  color: #D64545;
+  font-weight: bold;
+}
