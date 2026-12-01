@@ -315,3 +315,63 @@ footer {
   color: #D64545;
   font-weight: bold;
 }
+
+.input--error {
+  border: 2px solid #D64545;
+}
+
+.is-hidden {
+  display: none;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab-button {
+  padding: 8px 16px;
+  border: none;
+  background: #e6e6e6;
+  cursor: pointer;
+}
+
+.tab-button.is-active {
+  background: #00A896;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.app-header {
+  background-color: #9d2121;
+}
+
+.app-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-right: 32px;
+  margin-bottom: 0;
+}
+
+.tab-button {
+  min-width: 140px;
+  text-align: left;
+}
+
+.app-main:has(.tabs) {
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 100px;
+}
+
+.tab-panel {
+  width: 700px;
+  max-width: 100%;
+}
