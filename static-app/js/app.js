@@ -12,6 +12,8 @@ const grades = [
   { subject: "Проектирование интерфейсов", semester: 3, grade: 5 },
   { subject: "Базы данных", semester: 3, grade: 5 },
   { subject: "Иностранный язык", semester: 3, grade: 4 },
+  { subject: "Веб-технологии", semester: 4, grade: 5 },
+  { subject: "Операционные системы", semester: 4, grade: 4 },
   { subject: "Стандартизация и управление качеством", semester: 2, grade: 4 },
   { subject: "Вычислительная математика", semester: 2, grade: 3 },
 ];
@@ -39,6 +41,20 @@ function getBestSubject(grades) {
   return grades.reduce((best, item) => (item.grade > best.grade ? item : best));
 }
 
+function getYearResult(grades, firstSemester, secondSemester) {
+  const yearGrades = [
+    ...getGradesBySemester(grades, firstSemester),
+    ...getGradesBySemester(grades, secondSemester),
+  ];
+  const sum = yearGrades.reduce((acc, item) => acc + item.grade, 0);
+  return {
+    semesters: [firstSemester, secondSemester],
+    grades: yearGrades,
+    sum: sum,
+    average: getAverageGrade(yearGrades),
+  };
+}
+
 console.log(validateLogin("", ""));
 console.log(validateLogin("demo", "wrong"));
 console.log(validateLogin("demo", "demo123"));
@@ -47,6 +63,12 @@ console.log("За 3 семестр:", getGradesBySemester(grades, 3));
 console.log("Средний балл (все):", getAverageGrade(grades));
 console.log("Средний балл (3 семестр):", getAverageGradeBySemester(grades, 3));
 console.log("Лучший предмет:", getBestSubject(grades));
+
+const yearResult = getYearResult(grades, 3, 4);
+console.log("Семестры:", yearResult.semesters[0], "и", yearResult.semesters[1]);
+console.log("Оценки, вошедшие в расчёт:", yearResult.grades);
+console.log("Сумма баллов за год:", yearResult.sum);
+console.log("Итог за год (средний балл):", yearResult.average);
 
 const form = document.querySelector(".login-form");
 const message = document.querySelector("#login-message");
