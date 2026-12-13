@@ -4,19 +4,19 @@
 
 ### Мобильная раскладка (375px)
 
-![alt](ScreenShots/Labs2/mobile%20(375px)%20login.png)
+![alt](ScreenShots/Lab2/mobile%20(375px)%20login.png)
 
 ---
 
-![alt](ScreenShots/Labs2/mobile%20(375px)%20profile.png)
+![alt](ScreenShots/Lab2/mobile%20(375px)%20profile.png)
 
 ### Desktop версия
 
-![alt](ScreenShots/Labs2/desktop%20login.png)
+![alt](ScreenShots/Lab2/desktop%20login.png)
 
 ---
 
-![alt](ScreenShots/Labs2/mobile%20(375px)%20profile.png)
+![alt](ScreenShots/Lab2/desktop%20profile.png)
 
 ---
 
